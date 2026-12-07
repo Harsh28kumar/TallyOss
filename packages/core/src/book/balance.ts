@@ -3,6 +3,7 @@
 import { signedOpeningBalance } from "../ledger/index.js";
 import { add, subtract, type Money } from "../money/index.js";
 import { isDebitSide } from "../side.js";
+import { unknownLedgerError } from "./errors.js";
 import type { Book } from "./types.js";
 
 /**
@@ -13,7 +14,7 @@ import type { Book } from "./types.js";
 export function balanceOf(book: Book, ledgerName: string): Money {
   const ledger = book.ledgers.get(ledgerName);
   if (ledger === undefined) {
-    throw new Error(`Unknown ledger "${ledgerName}": expected a ledger that was added to the book`);
+    throw unknownLedgerError(ledgerName);
   }
 
   let balance = signedOpeningBalance(ledger);

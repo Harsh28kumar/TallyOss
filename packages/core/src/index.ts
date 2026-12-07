@@ -51,3 +51,18 @@ export { addLedger, balanceOf, emptyBook, postVoucher } from "./book/index.js";
 
 export type { TrialBalance, TrialBalanceRow } from "./trial-balance/index.js";
 export { trialBalance } from "./trial-balance/index.js";
+
+export type { Period } from "./period/index.js";
+export { assertValidPeriod, isBefore, isOnOrBefore, isWithinPeriod } from "./period/index.js";
+
+export type { ProfitAndLoss, ProfitAndLossRow } from "./profit-and-loss/index.js";
+export { profitAndLoss } from "./profit-and-loss/index.js";
+
+export type { BalanceSheet, BalanceSheetRow } from "./balance-sheet/index.js";
+export { balanceSheet } from "./balance-sheet/index.js";
+
+export type { DayBook, DayBookRow } from "./day-book/index.js";
+export { dayBook } from "./day-book/index.js";
+
+export type { LedgerStatement, LedgerStatementRow } from "./ledger-statement/index.js";
+export { ledgerStatement } from "./ledger-statement/index.js";
